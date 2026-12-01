@@ -106,7 +106,5 @@ Busca un icono de candado o «https://» en la barra de direcciones de tu navega
 
 Si no está seguro de si un mensaje de Login.gov es legítimo, no haga clic en ningún enlace, no llame a los números de teléfono indicados ni descargue archivos adjuntos. En su lugar, reenvíe el correo electrónico completo a phishing@gsa.gov.
 
-Si tiene alguna pregunta, comuníquese con nosotros al (844) 875-6446.
-
 ## Otros artículos
 * [¿Cómo protejo mi cuenta del fraude?](/es/help/fraud-concerns/protect-account-from-fraud/)

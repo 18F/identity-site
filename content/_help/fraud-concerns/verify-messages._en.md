@@ -109,8 +109,6 @@ Look for a lock icon or https:// in your browser's address bar to confirm you ha
 
 If you’re unsure whether a message from Login.gov is legitimate, do not click any links, call any listed phone numbers, or download any attachments. Instead, forward the entire email to <phishing@gsa.gov>.
 
-If you have any questions, contact us at (844) 875-6446.
-
 ## Related articles
 
 - [Help with agencies](/help/specific-agencies/overview/)
