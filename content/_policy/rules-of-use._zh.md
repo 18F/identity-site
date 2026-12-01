@@ -22,6 +22,8 @@ The Login.gov service offers the public secure and private online access to part
 
 The Login.gov service partners with other government agencies (“partners”) to allow you to access those services with just one Login.gov account, eliminating the need to create many separate accounts across government.
 
+Login.gov also serves as the authentication service for America.gov, a unified portal for public digital services. Through America.gov, you may authorize America.gov to act on your behalf with a participating agency application (for example, to submit an application or check its status). You give this authorization separately for each agency application and for each set of actions that can be taken by America.gov on your behalf at that application, and you may review and withdraw it at any time in your Login.gov account. Authorizing America.gov to act on your behalf is separate from consenting to share your information with that agency, which is managed separately. America.gov can act on your behalf only after you are signed in and using the America.gov service. 
+
 The Login.gov service protects your account by implementing strong security measures and protects your privacy by collecting the minimally necessary information from you and, in turn, revealing to partners only the information necessary for those partners to execute their service. And Login.gov does not share your personal information with a partner unless:
 
 1. You provided explicit consent (which you can revoke that at any time);
@@ -31,11 +33,11 @@ The Login.gov service protects your account by implementing strong security meas
 
 Some government applications that use Login.gov require you to verify your identity. This means that you must prove that you are who you say you are. That proof helps ensure that only the right people get access to sensitive information.
 
-You will only be asked to verify your identity the first time you sign into certain government applications. After you verify your identity with Login.gov for one government application, you usually don’t need to do it again for other government applications. By providing the Login.gov service with the information needed to verify your account, you authorize it to use that information to conduct activities necessary to ensure your identity, including sharing information with certain third parties, namely identity proofing services. The Login.gov service requires those parties to hold your information confidentially and not to use it for other purposes, as detailed in our [Privacy Policy]({% link _policy/privacy._zh.md %}).
+You will only be asked to verify your identity the first time you sign into certain government applications, and you generally don’t need to do it again for other government applications. A limited number of agencies conduct their own identity assurance review and require a current verification for certain transactions. By providing the Login.gov service with the information needed to verify your account, you authorize it to use that information to conduct activities necessary to ensure your identity, including sharing information with certain third parties, namely identity proofing services. The Login.gov service requires those parties to hold your information confidentially and not to use it for other purposes, as detailed in our [Privacy Policy]({% link _policy/privacy._zh.md %}).
 
 The Login.gov service employs recognized security and privacy best practices.
 
-Prior to using the Login.gov service, you are required to agree to these Rules of Use. In the event Login.gov significantly changes its Rules of Use, you will be given the option to agree or to decline the updated Rules of Use the next time you login. Similarly, when conducting certain activities in the Login.gov service, such as providing personal information for the first time, the Login.gov service may require you to re-confirm your understanding of how it uses your information.
+Prior to using the Login.gov service, you are required to agree to these Rules of Use. Login.gov requires re-acceptance of these Rules of Use where there is a material change affecting your account. Where re-acceptance is required, you will be asked to accept the updated Rules of Use the next time you sign in. Similarly, when conducting certain activities in the Login.gov service, such as providing personal information for the first time, the Login.gov service may require you to re-confirm your understanding of how it uses your information.
 
 ## 2. Your Agreement
 
@@ -127,7 +129,7 @@ Terminating your account does not delete information retained for fraud detectio
 
 ## 7. Authorities
 
-The Login.gov service is operated within the United States, but is accessible globally for public use. The Login.gov service is operated by the General Services Administration under authorities and guidance found in [6 USC § 1523 (b)(1)(A)-(E)](https://www.govinfo.gov/content/pkg/USCODE-2024-title6/html/USCODE-2024-title6-chap6-subchapII-sec1523.htm), the E-Government Act of 2002 (Pub. L. 107–347, 44 U.S.C. 3501 note), [40 USC § 501]( https://www.govinfo.gov/content/pkg/USCODE-2024-title40/html/USCODE-2024-title40-subtitleI-chap5-subchapI-sec501.htm), [40 USC § 502](https://www.govinfo.gov/content/pkg/USCODE-2024-title40/html/USCODE-2024-title40-subtitleI-chap5-subchapI-sec502.htm), and [OMB M-19-17](https://www.whitehouse.gov/wp-content/uploads/2019/05/M-19-17.pdf).
+The Login.gov service is operated within the United States, but is accessible globally for public use. The Login.gov service is operated by the General Services Administration under authorities and guidance found in [6 USC § 1523 (b)(1)(A)-(E)]( https://www.govinfo.gov/content/pkg/USCODE-2024-title6/html/USCODE-2024-title6-chap6-subchapII-sec1523.htm), the E-Government Act of 2002 (Pub. L. 107–347, 44 U.S.C. 3501 note), [40 USC § 501](https://www.govinfo.gov/content/pkg/USCODE-2024-title40/html/USCODE-2024-title40-subtitleI-chap5-subchapI-sec501.htm), [40 USC § 502]( https://www.govinfo.gov/content/pkg/USCODE-2024-title40/html/USCODE-2024-title40-subtitleI-chap5-subchapI-sec502.htm), and [OMB M-19-17](https://www.whitehouse.gov/wp-content/uploads/2019/05/M-19-17.pdf).
 
 ## 8. Service Operation and Customer Support
 
@@ -148,6 +150,8 @@ The Login.gov service connects the public to government agencies more easily by 
 Partner agencies select the information they require from the list of attributes we support. If we don’t already have it, we request that information from you; validate it, and ask for your consent to share it with the partner agency. Partners can request a variety of information such as name, address, birth date, phone number and email address. Partners are required to protect this information in compliance with federal law and policy.
 
 We do not share your PII with a partner without your consent outside of the routine uses described in our Privacy Act Statement and our system of records notice GSA/TTS-1 (for example, if disclosure is necessary to investigate fraud related to your account). You may revoke this consent at any time, and we will stop sharing your information with the partner going forward. Revoking consent does not delete information already shared, and does not affect information already provided to a partner for fraud detection and investigation. The partner may retain information it has already received subject to its own data retention policies. The Login.gov service does not collect any information you provide directly to the partner.
+
+If you have authorized America.gov to act on your behalf with a partner agency application, you may review and withdraw that authorization at any time in your Login.gov account. Withdrawing consent stops America.gov from acting on your behalf with that agency application going forward, and is separate from withdrawing your consent to share information with that agency.
 
 Prospective partners and other interested parties can find more information about the partner onboarding process from the Login.gov [developer guide](https://developers.login.gov/).
 
