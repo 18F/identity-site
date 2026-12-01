@@ -17,7 +17,7 @@ Check the sender’s details: Login.gov emails will only send emails from **<no-
     {%
       include components/image-example-correct.html
       image_alt_text='Sample email that highlights no-reply@login.gov'
-      image='/assets/img/fraud-concerns/login-email-address-real.png'
+      image='/assets/img/fraud-concerns/en/login-email-address-real.svg'
       text='Legitimate Login.gov email'
     %}
   </div>
@@ -25,7 +25,7 @@ Check the sender’s details: Login.gov emails will only send emails from **<no-
     {%
       include components/image-example-incorrect.html
       image_alt_text='Sample email that highlights login@logingov.net'
-      image='/assets/img/fraud-concerns/login-email-address-fake.png'
+      image='/assets/img/fraud-concerns/en/login-email-address-fake.svg'
       bordered_image=true
       text='Fraudulent email address'
     %}
@@ -39,7 +39,7 @@ If you receive an unsolicited text or email, do not click any links or reply to 
     {%
       include components/image-example-correct.html
       image_alt_text='Sample text message of a legitimate text from Login.gov that reads Dont share this code with anyone. Your code is 244251. It expires in 10 minutes'
-      image='/assets/img/fraud-concerns/login-sms-real.png'
+      image='/assets/img/fraud-concerns/en/login-sms-real-en.svg'
       text='Legitimate Login.gov text message'
     %}
   </div>
@@ -47,7 +47,7 @@ If you receive an unsolicited text or email, do not click any links or reply to 
     {%
       include components/image-example-incorrect.html
       image_alt_text='Sample text message of a fraudelent text that is not from Login.gov that says URGENT: Click here to access your latest Login.gov benefits document'
-      image='/assets/img/fraud-concerns/login-sms-fake.png'
+      image='/assets/img/fraud-concerns/en/login-sms-fake-en.svg'
       bordered_image=true
       text='Fraudulent text message'
     %}
@@ -62,14 +62,14 @@ If you receive an unsolicited text or email, do not click any links or reply to 
 - Payment requests via gift cards, wire transfers, or cryptocurrency
 - Notes of benefits statements
 
-Login.gov will NEVER send you benefit information.
+Login.gov will **NEVER** send you benefit information.
 
 <div class="grid-row grid-gap">
   <div class="tablet:grid-col">
     {%
       include components/image-example-incorrect.html
       image_alt_text='An image of a fraudlent email that says that it is from Login.gov. It has a header that says Updated Account Statement, statement date Tuesday May 5, 2026, Type Social Security Administration Benefits Report, Reference ID 162031'
-      image='/assets/img/fraud-concerns/login-gov-fake-email.png'
+      image='/assets/img/fraud-concerns/en/login-email-fake-english.svg'
       bordered_image=true
       text='Fraudulent email'
     %}
@@ -88,7 +88,7 @@ Before signing in, take a moment to verify that the website address is correct, 
     {%
       include components/image-example-correct.html
       image_alt_text='Browser window highlighting secure.login.gov'
-      image='/assets/img/fraud-concerns/login-URL-real.png'
+      image='/assets/img/fraud-concerns/en/login-URL-real-en.svg'
       text='Legitimate Login.gov URL'
     %}
   </div>
@@ -96,7 +96,7 @@ Before signing in, take a moment to verify that the website address is correct, 
     {%
       include components/image-example-incorrect.html
       image_alt_text='Browser window highlighting ssalogin.org'
-      image='/assets/img/fraud-concerns/login-URL-fake.png'
+      image='/assets/img/fraud-concerns/en/login-URL-fake.svg'
       bordered_image=true
       text='Fraudulent website'
     %}
