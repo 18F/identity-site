@@ -14,11 +14,13 @@ component:
     ### Login.gov sert à sécuriser votre compte lorsque vous accédez à :
 
 
-    * des emplois fédéraux (USAJOBS - Bureau de la gestion du personnel)
+    * des informations fiscales
 
-    * Global Entry (Programme pour les voyageurs dignes de confiance - Département de la sécurité intérieure)
+    * des prestations publiques
 
-    * Et davantage…
+    * des emplois fédéraux
+
+    * et plus encore…
   col2: >-
     ## Accès privé sécurisé pour le public
 

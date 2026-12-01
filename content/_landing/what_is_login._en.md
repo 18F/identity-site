@@ -15,9 +15,11 @@ component:
     ### Login.gov is used to secure your account when you access:
 
 
-    * Federal jobs (USAJOBS  - Office of Personnel Management)
+    * Tax information
 
-    * Global Entry (Trusted Traveler Programs - Department of Homeland Security)
+    * Government benefits
+
+    * Federal jobs
 
     * And more…
   col2: >-
