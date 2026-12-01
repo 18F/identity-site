@@ -55,7 +55,7 @@ In addition to details about your consent stated elsewhere in these terms, by ac
 
 You further agree that you will NOT misrepresent your identity or any information you present in the Login.gov service, including through customer support channels.
 
-You also agree that you are bound by these terms and the [Privacy Policy]({% link _policy/index._en.md %}), and other terms related to the Login.gov service.
+You also agree that you are bound by these terms and the [Privacy Policy]({% link _policy/index._zh.md %}), and other terms related to the Login.gov service.
 
 We will post any changes to these terms to this page. If at any time you no longer agree to these terms or any other relevant terms of the Login.gov service, you may close your Login.gov account.
 
