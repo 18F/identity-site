@@ -11,7 +11,7 @@ component:
 
     Les organismes fédéraux partenaires proposent toute une gamme de services tels que :
 
-    * [IRS.gov](https://www.irs.gov/){:class="external-link"} (Service des recettes internes)
+    * [IRS.gov](https://www.irs.gov/){:class="external-link"} (Internal Revenue Service)
 
     * [My Social Security](https://www.ssa.gov/myaccount?utm_source=ds&utm_medium=website&utm_content=gsa_brochure&utm_id=myssa){:class="external-link"} (Administration de la Sécurité sociale)
 
