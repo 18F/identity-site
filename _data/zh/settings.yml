@@ -192,11 +192,11 @@ contact_page:
       seeing_errors: 我登录Login.gov时看到的是出错/黑屏
       service_quality: 服务质量
       site_navigation: 我不知道到哪里去设立账户
-      state_issued_id_error: 我的州颁发的身份证件没被接受
-      unwanted_otp: 我在从Login.gov 收到安全代码，但我并没有要求这些代码
+      someone_created_an_account_for_me: 有人用我的名字创建了一个 Login.gov 账户
       someone_else_signed_in: 有人登录了我的 Login.gov 账户
       someone_made_changes_to_my_account: 有人对我的 Login.gov 账户做了更改
-      someone_created_an_account_for_me: 有人用我的名字创建了一个 Login.gov 账户
+      state_issued_id_error: 我的州颁发的身份证件没被接受
+      unwanted_otp: 我在从Login.gov 收到安全代码，但我并没有要求这些代码
       verify_identity_error: 我的社会保障号码或地址与记录不符
       wrong_account_update: 错误账户更新
     title: 提交寻求帮助工单
@@ -205,9 +205,9 @@ contact_page:
       creating_account: 设立一个 Login.gov 账户
       feedback: 反馈或其他
       not_login_gov: 不是 Login.gov
-      report_suspicious_activity: 举报可疑活动
       other: 其他
       piv_cac: PIV/CAC 问题
+      report_suspicious_activity: 举报可疑活动
       security_codes: Login.gov 安全代码
       signing_in: 登录进入你的 Login.gov 账户
       verifying_identity: 验证你的身份

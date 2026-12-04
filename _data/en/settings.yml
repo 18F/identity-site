@@ -199,22 +199,22 @@ contact_page:
       seeing_errors: I’m seeing an error/blank screen when accessing Login.gov
       service_quality: Service quality
       site_navigation: I don’t know where to go to create an account
+      someone_created_an_account_for_me: Someone created a Login.gov account in my name
+      someone_else_signed_in: Someone else signed into my Login.gov account
+      someone_made_changes_to_my_account: Someone made changes to my Login.gov account
       state_issued_id_error: My state-issued ID wasn’t accepted
       unwanted_otp: I am receiving security codes from Login.gov that I didn’t request
       verify_identity_error: My SSN or address doesn’t match records
       wrong_account_update: Wrong account update
-      someone_else_signed_in: Someone else signed into my Login.gov account
-      someone_made_changes_to_my_account: Someone made changes to my Login.gov account
-      someone_created_an_account_for_me: Someone created a Login.gov account in my name
     title: Submit a help ticket
     topics:
       changing_settings: Changing your Login.gov information
       creating_account: Create a Login.gov account
       feedback: Feedback or other
-      report_suspicious_activity: Report suspicious activity
       not_login_gov: Not Login.gov
       other: Other
       piv_cac: PIV/CAC issue
+      report_suspicious_activity: Report suspicious activity
       security_codes: Login.gov security codes
       signing_in: Signing in to your Login.gov account
       verifying_identity: Verifying your identity

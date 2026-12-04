@@ -220,23 +220,23 @@ contact_page:
         Login.gov.
       service_quality: Qualité de service
       site_navigation: Je ne sais pas sur quelle page aller pour créer un compte.
+      someone_created_an_account_for_me: Quelqu’un a créé un compte Login.gov à mon nom
+      someone_else_signed_in: Quelqu’un d’autre s’est connecté à mon compte Login.gov
+      someone_made_changes_to_my_account: Quelqu’un d’autre a effectué des modifications dans mon compte Login.gov
       state_issued_id_error: Ma pièce d’identité d’un État n’a pas été acceptée
       unwanted_otp: Je reçois des codes de sécurité de Login.gov que je n’ai pas demandés.
       verify_identity_error: Mon numéro de sécurité sociale ou mon adresse ne
         correspondent pas aux informations stockées
       wrong_account_update: Actualisation du compte erronée
-      someone_else_signed_in: Quelqu’un d’autre s’est connecté à mon compte Login.gov
-      someone_made_changes_to_my_account: Quelqu’un d’autre a effectué des modifications dans mon compte Login.gov
-      someone_created_an_account_for_me: Quelqu’un a créé un compte Login.gov à mon nom
     title: Envoyer un ticket de demande d’assistance
     topics:
       changing_settings: Modifier vos informations sur Login.gov
       creating_account: Créer un compte Login.gov
       feedback: Commentaires ou autres
       not_login_gov: Ne concerne pas Login.gov
-      report_suspicious_activity: Signaler une activité suspecte
       other: Autre
       piv_cac: Difficultés avec une carte PIV/CAC
+      report_suspicious_activity: Signaler une activité suspecte
       security_codes: Codes de sécurité Login.gov
       signing_in: Vous connecter à votre compte Login.gov
       verifying_identity: Confirmer votre identité
