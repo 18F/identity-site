@@ -11,11 +11,13 @@ component:
 
     Les organismes fédéraux partenaires proposent toute une gamme de services tels que :
 
-    * [My Social Security (Administration de la Sécurité sociale)](https://www.ssa.gov/myaccount?utm_source=ds&utm_medium=website&utm_content=gsa_brochure&utm_id=myssa){:class="external-link"}
+    * [IRS.gov](https://www.irs.gov/){:class="external-link"} (Internal Revenue Service)
 
-    * Medicare ([Medicare.gov](https://www.medicare.gov/){:class="external-link"} - Département de la Santé et des Services sociaux)
+    * [My Social Security](https://www.ssa.gov/myaccount?utm_source=ds&utm_medium=website&utm_content=gsa_brochure&utm_id=myssa){:class="external-link"} (Administration de la Sécurité sociale)
 
-    * [VA.gov](https://www.va.gov/){:class="external-link"} (Affairs département des Anciens Combattants)
+    * [Medicare.gov](https://www.medicare.gov/){:class="external-link"} (Département de la Santé et des Services humains)
+
+    * [VA.gov](https://www.va.gov/){:class="external-link"} (Département des Anciens Combattants)
   col2: >-
     Login.gov respecte les dernières [normes de sécurité](/fr/policy/)
     mises en place par les plus grandes organisations de sécurité, telles que

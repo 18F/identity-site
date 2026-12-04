@@ -13,9 +13,11 @@ component:
 
     Our participating government partners offer a variety of services such as:
 
-    * [My Social Security (Social Security Administration)](https://www.ssa.gov/myaccount?utm_source=ds&utm_medium=website&utm_content=gsa_brochure&utm_id=myssa){:class="external-link"}
+    * [IRS.gov](https://www.irs.gov/){:class="external-link"} (Internal Revenue Service)
 
-    * Medicare ([Medicare.gov](https://www.medicare.gov/){:class="external-link"} - Health and Human services) 
+    * [My Social Security](https://www.ssa.gov/myaccount?utm_source=ds&utm_medium=website&utm_content=gsa_brochure&utm_id=myssa){:class="external-link"} (Social Security Administration)
+
+    * [Medicare.gov](https://www.medicare.gov/){:class="external-link"} (Department of Health and Human Services)
 
     * [VA.gov](https://www.va.gov/){:class="external-link"} (Department of Veterans Affairs)
   col2: >-
