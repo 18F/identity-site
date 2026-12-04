@@ -207,6 +207,9 @@ contact_page:
       seeing_errors: Veo una pantalla de error/en blanco al acceder a Login.gov
       service_quality: Calidad del servicio
       site_navigation: No sé dónde ir para crear una cuenta
+      someone_created_an_account_for_me: Alguien creó una cuenta de Login.gov a mi nombre
+      someone_else_signed_in: Alguien más inició sesión en mi cuenta de Login.gov
+      someone_made_changes_to_my_account: Alguien hizo cambios en mi cuenta de Login.gov
       state_issued_id_error: No se aceptó mi identificación emitida por el estado
       unwanted_otp: Estoy recibiendo códigos de seguridad de Login.gov que no he solicitado
       verify_identity_error: Mi número del Seguro Social o mi dirección no coinciden con los registros
@@ -219,6 +222,7 @@ contact_page:
       not_login_gov: No relacionado con Login.gov
       other: Otro
       piv_cac: Problema con tarjeta PIV o CAC
+      report_suspicious_activity: Reportar actividades sospechosas
       security_codes: Códigos de seguridad de Login.gov
       signing_in: Iniciar sesión en su cuenta de Login.gov
       verifying_identity: Verificar su identidad
