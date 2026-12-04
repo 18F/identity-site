@@ -211,12 +211,16 @@ contact_page:
       unwanted_otp: Estoy recibiendo códigos de seguridad de Login.gov que no he solicitado
       verify_identity_error: Mi número del Seguro Social o mi dirección no coinciden con los registros
       wrong_account_update: Actualización incorrecta de la cuenta
+      someone_else_signed_in: Alguien más inició sesión en mi cuenta de Login.gov
+      someone_made_changes_to_my_account: Alguien hizo cambios en mi cuenta de Login.gov
+      someone_created_an_account_for_me: Alguien creó una cuenta de Login.gov a mi nombre
     title: Enviar un ticket de ayuda
     topics:
       changing_settings: Cambiar su información de Login.gov
       creating_account: Cree una cuenta de Login.gov
       feedback: Comentario u otro
       not_login_gov: No relacionado con Login.gov
+      report_suspicious_activity: Reportar actividades sospechosas
       other: Otro
       piv_cac: Problema con tarjeta PIV o CAC
       security_codes: Códigos de seguridad de Login.gov
