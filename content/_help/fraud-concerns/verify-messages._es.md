@@ -66,7 +66,7 @@ Login.gov NUNCA le enviará información sobre beneficios.
   <div class="tablet:grid-col">
     {%
       include components/image-example-incorrect.html
-      image_alt_text='Una imagen de un correo electrónico fraudulento que afirma provenir de Login.gov. Incluye un encabezado que dice «Estado de cuenta actualizado»; la fecha del estado de cuenta es martes, 5 de mayo de 2026; el tipo es «Informe de beneficios de la Administración del Seguro Social» y el ID de referencia es 162031.'
+      image_alt_text='Una imagen de un correo electrónico fraudulento que afirma provenir de Login.gov'
       image='/assets/img/fraud-concerns/es/login-email-fake-espanol.svg'
       text='Correo electrónico fraudulento'
     %}

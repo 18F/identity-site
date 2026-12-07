@@ -66,7 +66,7 @@ Login.gov ne vous enverra JAMAIS d'informations relatives à vos prestations.
   <div class="tablet:grid-col">
     {%
       include components/image-example-incorrect.html
-      image_alt_text='Une image d’un courriel frauduleux qui prétend provenir de Login.gov. Il comporte un en-tête indiquant « Relevé de compte mis à jour »; la date du relevé est le mardi 5 mai 2026, le type est « Rapport sur les prestations de la Social Security Administration » et l’identifiant de référence est 162031.'
+      image_alt_text='Une image d’un courriel frauduleux qui prétend provenir de Login.gov'
       image='/assets/img/fraud-concerns/fr/login-email-fake-french.svg'
       bordered_image=true
       text='E-mail frauduleuse'

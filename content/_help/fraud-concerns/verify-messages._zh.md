@@ -68,7 +68,7 @@ Login.gov 绝不会向您发送福利信息。
   <div class="tablet:grid-col">
     {%
       include components/image-example-incorrect.html
-      image_alt_text='这是一封冒充 Login.gov 发出的欺诈邮件的截图。邮件标题为“账户对账单更新”（Updated Account Statement），对账单日期为 2026 年 5 月 5 日（星期二），类型为“社会保障局福利报告”（Social Security Administration Benefits Report），参考编号为 162031。'
+      image_alt_text='一封冒充来自 Login.gov 的欺诈邮件的截图'
       bordered_image=true
       text='欺诈邮件'
     %}
@@ -81,7 +81,7 @@ Login.gov 绝不会向您发送福利信息。
 
 **请检查 URL**
 
-登录前，请花一点时间确认网站地址是否正确，网址应以 .gov 结尾（例如 login.gov）。 
+登录前，请花一点时间确认网站地址是否正确，网址应以 .gov 结尾（例如 login.gov）。
 
 <div class="grid-row grid-gap">
   <div class="tablet:grid-col">

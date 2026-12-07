@@ -68,7 +68,7 @@ Login.gov will **NEVER** send you benefit information.
   <div class="tablet:grid-col">
     {%
       include components/image-example-incorrect.html
-      image_alt_text='An image of a fraudlent email that says that it is from Login.gov. It has a header that says Updated Account Statement, statement date Tuesday May 5, 2026, Type Social Security Administration Benefits Report, Reference ID 162031'
+      image_alt_text='An image of a fraudlent email that says that it is from Login.gov'
       image='/assets/img/fraud-concerns/en/login-email-fake-english.svg'
       bordered_image=true
       text='Fraudulent email'
