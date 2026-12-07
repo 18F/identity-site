@@ -10,7 +10,7 @@ order: 2
 
 Login.gov solo le enviará un correo electrónico si realiza alguna acción en su cuenta, como actualizar su contraseña o cambiar su dirección de correo electrónico.
 
-Verifique los datos del remitente: los correos electrónicos de Login.gov se envían únicamente desde **no-reply@login.gov**.
+Verifique los datos del remitente: los correos electrónicos de Login.gov se envían únicamente desde **<no-reply@login.gov>**.
 
 
 <div class="grid-row grid-gap">
@@ -27,7 +27,6 @@ Verifique los datos del remitente: los correos electrónicos de Login.gov se env
       include components/image-example-incorrect.html
       image_alt_text='Ejemplo de correo electrónico que destaca login@logingov.net como un correo electrónico fraudulento.'
       image='/assets/img/fraud-concerns/es/login-email-address-fake-esp.svg'
-      bordered_image=true
       text='dirección de correo electrónico fraudulento'
     %}
   </div>
@@ -49,7 +48,6 @@ Si recibe un mensaje de texto o un correo electrónico no solicitado, no haga cl
       include components/image-example-incorrect.html
       image_alt_text='Ejemplo de correo electrónico que destaca login@logingov.net'
       image='/assets/img/fraud-concerns/es/login-sms-fake-es.svg'
-      bordered_image=true
       text='Mensaje de texto fraudulento'
     %}
   </div>
@@ -107,4 +105,5 @@ Busca un icono de candado o «https://» en la barra de direcciones de tu navega
 Si no está seguro de si un mensaje de Login.gov es legítimo, no haga clic en ningún enlace, no llame a los números de teléfono indicados ni descargue archivos adjuntos. En su lugar, reenvíe el correo electrónico completo a phishing@gsa.gov.
 
 ## Otros artículos
+* [Ayuda con agencias](/es/help/specific-agencies/overview/)
 * [¿Cómo protejo mi cuenta del fraude?](/es/help/fraud-concerns/protect-account-from-fraud/)
