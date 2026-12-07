@@ -10,7 +10,7 @@ order: 2
 
 Login.gov will only email you if you take action on your account like updating your password or changing your email address.
 
-Check the sender’s details: Login.gov emails will only send emails from **<no-reply@login.gov>.**
+Check the sender’s details: Login.gov emails will only send emails from **<no-reply@login.gov>**.
 
 <div class="grid-row grid-gap">
   <div class="tablet:grid-col">
