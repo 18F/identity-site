@@ -181,6 +181,24 @@
       ],
     ),
     new TopicEntry(
+      'Fraud Related',
+      '{{ site.data.[page.lang].settings.contact_page.support_request_form.topics.report_suspicious_activity | escape_quotes }}',
+      [
+        new TopicEntry(
+          'Suspected account takeover',
+          '{{ site.data.[page.lang].settings.contact_page.support_request_form.subtopics.someone_else_signed_in | escape_quotes }}',
+        ),
+        new TopicEntry(
+          'Suspected account takeover',
+          '{{ site.data.[page.lang].settings.contact_page.support_request_form.subtopics.someone_made_changes_to_my_account | escape_quotes }}',
+        ),
+        new TopicEntry(
+          'Suspected account creation',
+          '{{ site.data.[page.lang].settings.contact_page.support_request_form.subtopics.someone_created_an_account_for_me | escape_quotes }}',
+        ),
+      ]
+    ),
+    new TopicEntry(
       'Changing Settings',
       '{{ site.data.[page.lang].settings.contact_page.support_request_form.topics.changing_settings | escape_quotes }}',
       [

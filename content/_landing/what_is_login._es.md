@@ -14,9 +14,11 @@ component:
     ### Login.gov se usa para proteger su cuenta cuando usted accede a:
 
 
-    * Empleo en el gobierno federal (USAJOBS, Oficina de Administración de Personal)
+    * Información sobre impuestos
 
-    * Global Entry (Programas para viajeros de confianza, Departamento de Seguridad Nacional)
+    * Beneficios del gobierno
+
+    * Empleos en el gobierno federal
 
     * Y más…
   col2: >-

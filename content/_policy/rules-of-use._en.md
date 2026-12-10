@@ -24,32 +24,36 @@ The Login.gov service offers the public secure and private online access to part
 
 The Login.gov service partners with other government agencies (“partners”) to allow you to access those services with just one Login.gov account, eliminating the need to create many separate accounts across government.
 
-The Login.gov service protects your account by implementing strong security measures and protects your privacy by collecting the minimally necessary information from you and, in turn, revealing to partners only the information necessary for those partners to execute their service. And Login.gov never shares validated personal information with a partner unless:
+Login.gov also serves as the authentication service for America.gov, a unified portal for public digital services. Through America.gov, you may authorize America.gov to act on your behalf with a participating agency application (for example, to submit an application or check its status). You give this authorization separately for each agency application and for each set of actions that can be taken by America.gov on your behalf at that application, and you may review and withdraw it at any time in your Login.gov account. Authorizing America.gov to act on your behalf is separate from consenting to share your information with that agency, which is managed separately. America.gov can act on your behalf only after you are signed in and using the America.gov service. 
+
+The Login.gov service protects your account by implementing strong security measures and protects your privacy by collecting the minimally necessary information from you and, in turn, revealing to partners only the information necessary for those partners to execute their service. And Login.gov does not share your personal information with a partner unless:
 
 1. You provided explicit consent (which you can revoke that at any time);
 2. Disclosure is required by law; or
 3. Disclosure is necessary to investigate fraud related to your account.
+4. You began or attempted to access that partner's service and the partner has an agreement with Login.gov to receive this information for fraud prevention, in which case information about your identity verification attempts — including attempts you do not complete — is shared with that partner at the time of your attempt to help detect and prevent fraud, as described in Section 4.
 
 Some government applications that use Login.gov require you to verify your identity. This means that you must prove that you are who you say you are. That proof helps ensure that only the right people get access to sensitive information.
 
-You will only be asked to verify your identity the first time you sign into certain government applications. After you verify your identity with Login.gov for one government application, you usually don’t need to do it again for other government applications. By providing the Login.gov service with the information needed to verify your account, you authorize it to use that information to conduct activities necessary to ensure your identity, including sharing information with certain third parties, namely identity proofing services. The Login.gov service requires those parties to hold your information confidentially and not to use it for other purposes, as detailed in our [Privacy Policy]({% link _policy/privacy._en.md %}).
+You will only be asked to verify your identity the first time you sign into certain government applications, and you generally don’t need to do it again for other government applications. A limited number of agencies conduct their own identity assurance review and require a current verification for certain transactions. By providing the Login.gov service with the information needed to verify your account, you authorize it to use that information to conduct activities necessary to ensure your identity, including sharing information with certain third parties, namely identity proofing services. The Login.gov service requires those parties to hold your information confidentially and not to use it for other purposes, as detailed in our [Privacy Policy]({% link _policy/privacy._en.md %}).
 
 The Login.gov service employs recognized security and privacy best practices.
 
-Prior to using the Login.gov service, you are required to agree to these Rules of Use. In the event Login.gov significantly changes its Rules of Use, you will be given the option to agree or to decline the updated Rules of Use the next time you login. Similarly, when conducting certain activities in the Login.gov service, such as providing personal information for the first time, the Login.gov service may require you to re-confirm your understanding of how it uses your information.
+Prior to using the Login.gov service, you are required to agree to these Rules of Use. Login.gov requires re-acceptance of these Rules of Use where there is a material change affecting your account. Where re-acceptance is required, you will be asked to accept the updated Rules of Use the next time you sign in. Similarly, when conducting certain activities in the Login.gov service, such as providing personal information for the first time, the Login.gov service may require you to re-confirm your understanding of how it uses your information.
 
 ## 2. Your Agreement
 
 In addition to details about your consent stated elsewhere in these terms, by accepting these Rules of Use and using the Login.gov service, you agree that:
 
-1. You are at least 13 years of age and eligible to use Login.gov authentication services,
-2. If you use Login.gov identity proofing services, you are at least 18 years of age,
-3. You will use a valid email address that you own or control and that is capable of receiving ongoing communications, and you will not use disposable, temporary, or single-use email addresses or domains,
-4. Any information you provide to us is complete and accurate,
-5. If you verify your identity, the identity you claim when using the service is your own,
-6. You will comply with applicable local, state, and federal laws in your use of the service,
-7. You will keep your personal and login information confidential, and
-8. You will maintain accurate information in your account at all times.
+1. You understand and agree that, to help detect and prevent fraud, Login.gov keeps information about your identity verification attempts and the identity documents you submit, and may share information about your verification attempts — including attempts you do not complete — with the partner agency where you began or attempted access, as described in Section 4.
+2. You are at least 13 years of age and eligible to use Login.gov authentication services,
+3. If you use Login.gov identity proofing services, you are at least 18 years of age,
+4. You will use a valid email address that you own or control and that is capable of receiving ongoing communications, and you will not use disposable, temporary, or single-use email addresses or domains,
+5. Any information you provide to us is complete and accurate,
+6. If you verify your identity, the identity you claim when using the service is your own,
+7. You will comply with applicable local, state, and federal laws in your use of the service,
+8. You will keep your personal and login information confidential, and
+9. You will maintain accurate information in your account at all times.
 
 You further agree that you will NOT misrepresent your identity or any information you present in the Login.gov service, including through customer support channels.
 
@@ -67,12 +71,14 @@ We encourage you to set up multiple additional authenticators. This way, if you 
 
 The authenticators currently available to you in the Login.gov service are:
 
-1. A passphrase;
-2. Backup codes;
-3. One-time passcodes through SMS (text) or voice messaging, sent to a mobile device you control;
-4. One-time passcodes through authenticators apps such as Google Authenticator or Authy, downloaded to a mobile device of your own and registered with Login.gov;
-5. PIV and CAC cards, for federal and armed forces personnel only;
-6. WebauthN security devices and software, such as FIDO (“Fast IDentity Online”) tokens, Yubikeys, and Google’s Titan Security Keys, obtained by you and registered with Login.gov;
+* A passphrase;
+* Backup codes;
+* One-time passcodes through SMS (text) or voice messaging, sent to a mobile device you control;
+* One-time passcodes through authenticator apps downloaded to a mobile device of your own and registered with Login.gov;
+* PIV and CAC cards, for federal and armed forces personnel only;
+* WebauthN security devices and software, such as FIDO (“Fast IDentity Online”) tokens, Yubikeys, and Google’s Titan Security Keys, obtained by you and registered with Login.gov;
+* FIDO2-compliant security keys, obtained by you and registered with Login.gov;
+* Passkeys.
 
 Login.gov does not renew, reissue, or expire authenticators, but you can revoke an authenticator associated with your account at any time and, if desired, re-add it later. The Login.gov service does not issue physical authenticators. Authenticators other than passphrases or backup codes require hardware or software that you provide yourself.
 
@@ -95,11 +101,21 @@ Similarly, we’ll compare the information you give us to other records for adde
 
 In addition to validating the identity evidence you provide to us, we take additional steps to detect and prevent fraudulent account creation. We assess the device being used to access Login.gov, the identity being proofed, and your behavior during identity proofing. We collect information from the device to perform this assessment. We further detail how we use your information in our [Privacy Policy]({% link _policy/index._en.md %}).
 
+### Information we keep and share for fraud prevention
+
+When you go through identity proofing, we keep a secure, encrypted copy of the identity documents you submit (such as your driver's license, state ID, or passport, and any self-photograph), along with information about your identity verification attempts. We keep information from your verification attempts for up to one year. We keep the encrypted copies of your identity documents for a longer period, until their business use ceases, because identity fraud is sometimes not discovered until years after an attempt.
+
+If you began or attempted to access a partner agency's service and that partner agency has an agreement with Login.gov to receive this information for fraud prevention, information about your identity verification attempts — including attempts you do not complete — is shared with that partner at the time of your attempt, to help that partner detect and prevent fraud. That partner may also request the identity documents you submitted for use in an active fraud investigation, and may be able to do so for as long as the information is needed for that purpose.
+
+Within Login.gov, access to this information is restricted to authorized fraud operations personnel, hidden by default, and viewed only when needed for a fraud investigation. Login.gov's own ability to access your submitted identity documents ends after one year, though the encrypted copies remain stored.
+
 If you get an error and are unable to complete the identity proofing and verification process, redress instructions are provided with follow-on actions. Login.gov does not currently have a process to bypass standard identity proofing requirements.
 
 ### Biometric Data
 
 Some partners require verification through biometric comparison. In these instances, Login.gov will collect your self-photograph, which is compared to the portrait on your government-issued ID Card.
+
+Your self-photograph is retained in encrypted form for the same period as the other identity documents you submit, as described above. We also collect information about how you interact with your device during identity proofing (such as keyboard, mouse, and touchscreen behavior) to detect automated or fraudulent activity. This behavioral information is stored in a form that does not identify you individually and is retained for as long as it is needed to protect the service against fraud. Identity documents and self photographs are deleted at the end of their retention period unless needed for an active fraud investigation or as otherwise required by law. 
 
 ## 5. Automated Access
 
@@ -111,9 +127,11 @@ You can terminate your account at any time through your account profile. Additio
 
 In the unlikely event that the Login.gov service is discontinued, information on the account will be retained subject to our [System of Records Notice](https://www.federalregister.gov/documents/2024/05/13/2024-10404/privacy-act-of-1974-system-of-records), as amended. Specifically, user information, including profiles, log-in files, password files, audit trail files and extracts, system usage files, and cost-back files used to assess charges for system use are maintained in accordance with GSA’s Records Retention Schedule, GRS 03.2 item 030, and are destroyed when business use ceases.
 
+Terminating your account does not delete information retained for fraud detection and investigation. Information from your identity verification attempts is retained for up to one year, and encrypted copies of the identity documents you submitted are retained until their business use ceases, as described in Section 4. Information already shared with a partner agency remains subject to that agency's retention policies. 
+
 ## 7. Authorities
 
-The Login.gov service is operated within the United States, but is accessible globally for public use. The Login.gov service is operated by the General Services Administration under authorities and guidance found in [6 USC § 1523 (b)(1)(A)-(E)](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title6-section1523&num=0&edition=prelim), the E-Government Act of 2002 (Pub. L. 107–347, 44 U.S.C. 3501 note), [40 USC § 501](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title40-section501&num=0&edition=prelim), [40 USC § 502](https://uscode.house.gov/view.xhtml?hl=false&edition=prelim&req=granuleid%3AUSC-prelim-title40-section502&num=0&saved=%7CZ3JhbnVsZWlkOlVTQy1wcmVsaW0tdGl0bGU0MC1zZWN0aW9uNTAx%7C%7C%7C0%7Cfalse%7Cprelim), and [OMB M-19-17](https://www.whitehouse.gov/wp-content/uploads/2019/05/M-19-17.pdf).
+The Login.gov service is operated within the United States, but is accessible globally for public use. The Login.gov service is operated by the General Services Administration under authorities and guidance found in [6 USC § 1523 (b)(1)(A)-(E)]( https://www.govinfo.gov/content/pkg/USCODE-2024-title6/html/USCODE-2024-title6-chap6-subchapII-sec1523.htm), the E-Government Act of 2002 (Pub. L. 107–347, 44 U.S.C. 3501 note), [40 USC § 501](https://www.govinfo.gov/content/pkg/USCODE-2024-title40/html/USCODE-2024-title40-subtitleI-chap5-subchapI-sec501.htm), [40 USC § 502]( https://www.govinfo.gov/content/pkg/USCODE-2024-title40/html/USCODE-2024-title40-subtitleI-chap5-subchapI-sec502.htm), and [OMB M-19-17](https://www.whitehouse.gov/wp-content/uploads/2019/05/M-19-17.pdf).
 
 ## 8. Service Operation and Customer Support
 
@@ -125,7 +143,7 @@ As an authentication system and gateway to federal applications, we strive for h
 
 ### 2. Customer Support
 
-Customer support and help desk services are always available through [https://login.gov/contact/]({% link _policy/contact._en.md %}). When you submit for customer support, we will use any information you provide to address your question or comment, and may use your feedback to improve our service or for other purposes as we see fit, such as for marketing. In doing so, we will never reveal your personal information outside of the Login.gov service except as required by applicable law or as stated elsewhere in these terms.
+Customer support and help desk services are always available through [https://login.gov/contact/]({% link _policy/contact._en.md %}). When you submit for customer support, we will use any information you provide to address your question or comment, and may use your feedback to improve our service or for other purposes as we see fit, such as for marketing. In doing so, we will not reveal your personal information outside of the Login.gov service except as required by applicable law or as stated elsewhere in these terms.
 
 ## 9. Responsibilities of Our Partners
 
@@ -133,7 +151,9 @@ The Login.gov service connects the public to government agencies more easily by 
 
 Partner agencies select the information they require from the list of attributes we support. If we don’t already have it, we request that information from you; validate it, and ask for your consent to share it with the partner agency. Partners can request a variety of information such as name, address, birth date, phone number and email address. Partners are required to protect this information in compliance with federal law and policy.
 
-We will never share your PII with a partner without your consent outside of the routine uses described in our Privacy Act Statement and our system of records notice GSA/TTS-1 (for example, if disclosure is necessary to investigate fraud related to your account). You may revoke this consent at any time, and we will revoke the partner’s access to the information. The partner may, however, retain this information subject to their data retention policies. The Login.gov service does not collect any information you provide directly to the partner.
+We do not share your PII with a partner without your consent outside of the routine uses described in our Privacy Act Statement and our system of records notice GSA/TTS-1 (for example, if disclosure is necessary to investigate fraud related to your account). You may revoke this consent at any time, and we will stop sharing your information with the partner going forward. Revoking consent does not delete information already shared, and does not affect information already provided to a partner for fraud detection and investigation. The partner may retain information it has already received subject to its own data retention policies. The Login.gov service does not collect any information you provide directly to the partner.
+
+If you have authorized America.gov to act on your behalf with a partner agency application, you may review and withdraw that authorization at any time in your Login.gov account. Withdrawing consent stops America.gov from acting on your behalf with that agency application going forward, and is separate from withdrawing your consent to share information with that agency.
 
 Prospective partners and other interested parties can find more information about the partner onboarding process from the Login.gov [developer guide](https://developers.login.gov/).
 

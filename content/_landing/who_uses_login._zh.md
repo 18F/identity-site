@@ -11,11 +11,13 @@ component:
 
     参与本项目的政府伙伴提供各种各样的服务，比如：
 
-    * [我的社会保障（My Social Security）（社会保障局）](https://www.ssa.gov/myaccount?utm_source=ds&utm_medium=website&utm_content=gsa_brochure&utm_id=myssa){:class="external-link"}
+    * [IRS.gov](https://www.irs.gov/){:class="external-link"}（美国国税局）
 
-    * 联邦医疗保险（[Medicare.gov](https://www.medicare.gov/){:class="external-link"}）（卫生与公众服务部）
+    * [我的社会保障（My Social Security）](https://www.ssa.gov/myaccount?utm_source=ds&utm_medium=website&utm_content=gsa_brochure&utm_id=myssa){:class="external-link"}（社会保障署）
 
-    * [VA.gov](https://www.va.gov/){:class="external-link"} (退伍军人事务部)
+    * [Medicare.gov](https://www.medicare.gov/){:class="external-link"}（卫生与公众服务部）
+
+    * [VA.gov](https://www.va.gov/){:class="external-link"}（退伍军人事务部）
   col2: >-
     Login.gov 遵守由最知名的安全机构建立的最新的[安全标准](/zh/policy/)，这些机构包括国家标准与技术研究院（[National Institute of Standards and Technology](https://www.nist.gov/)）。
 
