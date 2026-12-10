@@ -28,7 +28,7 @@ Login.gov 为公众提供了一种简单、安全和私密的方式以便访问�
 - **2024 年 10 月 9 日**：GSA 宣布 Login.gov 的 IAL2 身份验证功能通过认证并正式全面开放使用。（[来源](https://www.gsa.gov/about-gsa/newsroom/news-releases/gsas-logingov-announces-certification-of-ial2-10092024)）
 - **2026 年 8 月**：美国白宫管理和预算办公室 (OMB) 发布指令，要求联邦各机构扩大使用 Login.gov 平台，将其作为默认登录选项。（[来源](https://www.whitehouse.gov/wp-content/uploads/2026/08/M-26-18-Scaling-Use-of-Login.gov-to-Deliver-a-Universal-Sign-on-for-Public-Services.pdf)）
 
-Login.gov 于 2017 年正式推出，其法律依据来自《联邦网络安全规定》的法定强制条款（[《美国法典》第 6 编第 1523 条 — 联邦网络安全规定，第 (b)(1)(D) 款](https://www.govinfo.gov/content/pkg/USCODE-2024-title6/html/USCODE-2024-title6-chap6-subchapII-sec1523.htm)）。该法条要求各政府机构：“对于机构旗下每一个需要用户身份验证的公共网站，应当采用由联邦总务管理局局长牵头开发的可信单点登录身份平台”，同时要求“落实身份管理机制……包含多因素身份鉴别”。
+Login.gov 于 2017 年正式推出，其法律依据来自《联邦网络安全规定》的法定强制条款（[《美国法典》第 6 编第 1523 条 — 联邦网络安全规定，第 (b)(1)(D) 款](https://www.govinfo.gov/app/details/USCODE-2024-title6/USCODE-2024-title6-chap6-subchapII-sec1523/context)）。该法条要求各政府机构：“对于机构旗下每一个需要用户身份验证的公共网站，应当采用由联邦总务管理局局长牵头开发的可信单点登录身份平台”，同时要求“落实身份管理机制……包含多因素身份鉴别”。
 
 Login.gov 最初由美国联邦总务管理局与美国数字服务局联合开发，现隶属于联邦总务管理局技术改造服务处。Login.gov 团队成员包括工程师、设计师、用户体验专家、产品经理，均具备政府及私营领域数字身份与反欺诈业务经验。团队通过公私合作引入业界顶尖技术，持续优化用户操作流程与界面设计，纳入最新网络安全标准，并联动联邦、州、地方合作机构扩大平台覆盖范围，迭代完善产品。
 
