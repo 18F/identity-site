@@ -10,7 +10,7 @@ order: 2
 
 Login.gov solo le enviará un correo electrónico si realiza alguna acción en su cuenta, como actualizar su contraseña o cambiar su dirección de correo electrónico.
 
-Verifique los datos del remitente: los correos electrónicos de Login.gov se envían únicamente desde **<no-reply@login.gov>**.
+Verifique los datos del remitente: los correos electrónicos de Login.gov se envían únicamente desde **no-reply@login.gov**.
 
 
 <div class="grid-row grid-gap">

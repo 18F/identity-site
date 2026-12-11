@@ -10,7 +10,7 @@ order: 2
 
 Login.gov will only email you if you take action on your account like updating your password or changing your email address.
 
-Check the sender’s details: Login.gov emails will only send emails from **<no-reply@login.gov>**.
+Check the sender’s details: Login.gov emails will only send emails from **no-reply@login.gov**.
 
 <div class="grid-row grid-gap">
   <div class="tablet:grid-col">
@@ -107,7 +107,7 @@ Look for a lock icon or https:// in your browser's address bar to confirm you ha
 
 ## How do I report a suspicious website or message?
 
-If you’re unsure whether a message from Login.gov is legitimate, do not click any links, call any listed phone numbers, or download any attachments. Instead, forward the entire email to <phishing@gsa.gov>.
+If you’re unsure whether a message from Login.gov is legitimate, do not click any links, call any listed phone numbers, or download any attachments. Instead, forward the entire email to phishing@gsa.gov.
 
 ## Related articles
 

@@ -11,7 +11,7 @@ order: 2
 只有当您对账户进行操作（例如更新密码或更改电子邮箱地址）时，Login.gov 才会向您发送电子邮件。
 
 请核对发件人信息：Login.gov 的电子邮件只会由
-**<no-reply@login.gov>** 发送。
+**no-reply@login.gov** 发送。
 
 <div class="grid-row grid-gap">
   <div class="tablet:grid-col">

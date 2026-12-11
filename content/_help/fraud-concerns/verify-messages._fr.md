@@ -10,7 +10,7 @@ order: 2
 
 Login.gov ne vous envoie d’e-mail que lorsque vous modifiez les informations de votre compte, par exemple votre mot de passe ou votre adresse e-mail.
 
-Vérifiez les coordonnées de l'expéditeur : les e-mails de Login.gov sont uniquement envoyés depuis l'adresse **no-reply@login.gov.**
+Vérifiez les coordonnées de l'expéditeur : les e-mails de Login.gov sont uniquement envoyés depuis l'adresse **no-reply@login.gov** .
 
 <div class="grid-row grid-gap">
   <div class="tablet:grid-col">
