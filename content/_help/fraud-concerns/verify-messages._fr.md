@@ -10,7 +10,7 @@ order: 2
 
 Login.gov ne vous envoie d’e-mail que lorsque vous modifiez les informations de votre compte, par exemple votre mot de passe ou votre adresse e-mail.
 
-Vérifiez les coordonnées de l'expéditeur : les e-mails de Login.gov sont uniquement envoyés depuis l'adresse **no-reply@login.gov** .
+Vérifiez les coordonnées de l'expéditeur : les e-mails de Login.gov sont uniquement envoyés depuis l'adresse **`no-reply@login.gov`** .
 
 <div class="grid-row grid-gap">
   <div class="tablet:grid-col">
@@ -103,7 +103,7 @@ Avant de vous connecter, prenez un moment pour vérifier que l'adresse du site w
 Vérifiez la présence d'une icône de cadenas ou de la mention « https:// » dans la barre d'adresse de votre navigateur pour confirmer que vous disposez d'une connexion sécurisée. Soyez vigilant face aux fautes d'orthographe, aux caractères supplémentaires ou aux extensions de domaine inhabituelles, telles que login.gov.co ou login-gov.com
 
 ## Comment signaler un site web ou un message suspect?
-Si vous avez un doute quant à l'authenticité d'un message provenant de Login.gov, ne cliquez sur aucun lien, n'appelez aucun numéro de téléphone indiqué et ne téléchargez aucune pièce jointe. Transférez plutôt l'e-mail dans son intégralité à l'adresse phishing@gsa.gov.
+Si vous avez un doute quant à l'authenticité d'un message provenant de Login.gov, ne cliquez sur aucun lien, n'appelez aucun numéro de téléphone indiqué et ne téléchargez aucune pièce jointe. Transférez plutôt l'e-mail dans son intégralité à l'adresse `phishing@gsa.gov`.
 
 ## Articles connexes
 * [Aide concernant des organismes spécifiques](/fr/help/specific-agencies/overview/)
